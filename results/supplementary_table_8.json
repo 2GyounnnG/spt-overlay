@@ -1,0 +1,23 @@
+{
+  "title": "Outcomes of the four tests.",
+  "manuscript_rows": [
+    {
+      "line": 595,
+      "cells": [
+        "Test and question",
+        "First program",
+        "Second program",
+        "Formal result"
+      ]
+    },
+    {
+      "line": 604,
+      "cells": [
+        "\\quad slope of unbinding over natural crowding, line \u00b10.5 (15 stretches)",
+        "Undecided. r=0.53 (0.04 to 1.02), 0.58 (0.10 to 1.06)",
+        "Undecided. r=-1.04 (-1.92 to -0.13), -0.57 (-1.07 to -0.06)",
+        "Undecided"
+      ]
+    }
+  ]
+}

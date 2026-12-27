@@ -1,0 +1,110 @@
+{
+  "title": "Where to count neighbours when molecules cluster: 40 new conditions",
+  "manuscript_rows": [
+    {
+      "line": 529,
+      "cells": [
+        "",
+        "\\multicolumn{2}{c}{All}",
+        "\\multicolumn{2}{c}{Membrane-like}",
+        "\\multicolumn{2}{c}{Nuclear-factor-like}"
+      ]
+    },
+    {
+      "line": 531,
+      "cells": [
+        "Neighbours counted within",
+        "share",
+        "deviation",
+        "share",
+        "deviation",
+        "share",
+        "deviation"
+      ]
+    },
+    {
+      "line": 533,
+      "cells": [
+        "(movie as it is)",
+        "\u2013",
+        "73 / 593",
+        "\u2013",
+        "63 / 1,524",
+        "\u2013",
+        "76 / 335"
+      ]
+    },
+    {
+      "line": 534,
+      "cells": [
+        "one linking distance",
+        87,
+        "2.6 / 24",
+        92,
+        "2.1 / 17",
+        80,
+        "4.5 / 42"
+      ]
+    },
+    {
+      "line": 535,
+      "cells": [
+        "two linking distances",
+        70,
+        "5.6 / 72",
+        85,
+        "3.4 / 50",
+        54,
+        "11 / 106"
+      ]
+    },
+    {
+      "line": 536,
+      "cells": [
+        "0.8 \u00b5m (the rule)",
+        85,
+        "2.8 / 27",
+        92,
+        "2.1 / 25",
+        76,
+        "4.6 / 52"
+      ]
+    },
+    {
+      "line": 537,
+      "cells": [
+        "0.5 \u00b5m",
+        72,
+        "3.8 / 83",
+        88,
+        "2.0 / 15",
+        57,
+        "9.4 / \u2013"
+      ]
+    },
+    {
+      "line": 538,
+      "cells": [
+        "1.2 \u00b5m",
+        69,
+        "6.2 / 81",
+        74,
+        "5.2 / 103",
+        64,
+        "7.2 / 45"
+      ]
+    },
+    {
+      "line": 539,
+      "cells": [
+        "2 \u00b5m",
+        38,
+        "13 / 257",
+        44,
+        "12 / 570",
+        32,
+        "15 / 132"
+      ]
+    }
+  ]
+}

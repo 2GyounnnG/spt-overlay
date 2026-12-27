@@ -1,0 +1,56 @@
+{
+  "photons": 108.76563648017732,
+  "checks": [
+    {
+      "check": "render_reference",
+      "value": 5.329070518200751e-15,
+      "unit": "max relative difference"
+    },
+    {
+      "check": "photon_scale",
+      "value": 108.76563648017732,
+      "unit": "photoelectrons/emitter/frame"
+    },
+    {
+      "check": "static_localization",
+      "value": 0.03500234043795561,
+      "unit": "\u00b5m per axis",
+      "details": "12700/15000 found, mean dx,dy=[-0.00010659 -0.00035818]"
+    },
+    {
+      "check": "static_fisher",
+      "value": 0.02944343698815105,
+      "unit": "\u00b5m per axis at mean flux"
+    },
+    {
+      "check": "noise_only",
+      "value": 0.0026666666666666666,
+      "unit": "false spots/frame",
+      "details": "8/3000"
+    },
+    {
+      "check": "moving_isolated_state_0",
+      "value": 0.8323634315749953,
+      "unit": "detection fraction",
+      "details": "4434/5327; centroid bias [-0.00019953  0.00062422] \u00b5m; per-axis RMSE 0.035225 \u00b5m"
+    },
+    {
+      "check": "moving_isolated_state_1",
+      "value": 0.8291956305858987,
+      "unit": "detection fraction",
+      "details": "1670/2014; centroid bias [-0.00084769  0.00099743] \u00b5m; per-axis RMSE 0.036478 \u00b5m"
+    },
+    {
+      "check": "blank_overlay",
+      "value": 1,
+      "unit": "1=bitwise identical",
+      "details": "6108 localizations after subtracting the flat donor background"
+    },
+    {
+      "check": "noisy_blank_overlay",
+      "value": -0.24606557377049176,
+      "unit": "relative change in truth-assigned peak count",
+      "details": "6100 before and 4599 after adding noise"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools==75.1.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spt-overlay"
+version = "0.1.0"
+description = "Single-molecule tracking crowding calibration by temporal image overlay"
+readme = "README.md"
+requires-python = ">=3.10,<3.14"
+license = { file = "LICENSE" }
+authors = [{ name = "Ruiqi Wang" }]
+dependencies = ["numpy==1.26.4", "scipy==1.13.1"]
+
+[tool.setuptools]
+packages = ["overlay"]
+
+[tool.setuptools.package-data]
+overlay = ["cpp/*.cpp"]

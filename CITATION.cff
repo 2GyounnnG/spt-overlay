@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: If you use this software, please cite the software and the accompanying manuscript.
+title: "spt-overlay: Temporal image overlay for single-molecule tracking"
+type: software
+authors:
+  - family-names: Wang
+    given-names: Ruiqi
+version: 0.1.0
+license: MIT
+preferred-citation:
+  type: manuscript
+  title: Self-calibration of crowding bias in single-molecule tracking by temporal image overlay
+  authors:
+    - family-names: Wang
+      given-names: Ruiqi
+  year: 2026

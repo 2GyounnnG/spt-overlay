@@ -1,0 +1,184 @@
+{
+  "title": "Simulated rod-shaped bacteria.",
+  "manuscript_rows": [
+    {
+      "line": 703,
+      "cells": [
+        "",
+        "",
+        "",
+        "\\multicolumn{2}{c}{Unbinding}",
+        "\\multicolumn{2}{c}{Binding}",
+        "\\multicolumn{2}{c}{Diffusion}"
+      ]
+    },
+    {
+      "line": 705,
+      "cells": [
+        "Set",
+        "Program",
+        "Gain (%)",
+        "movie",
+        "at zero",
+        "movie",
+        "at zero",
+        "movie",
+        "at zero"
+      ]
+    },
+    {
+      "line": 707,
+      "cells": [
+        "Sparsest stretch",
+        "first",
+        75,
+        52,
+        4,
+        59,
+        6,
+        23,
+        2
+      ]
+    },
+    {
+      "line": 708,
+      "cells": [
+        "",
+        "second",
+        72,
+        39,
+        -3,
+        58,
+        -5,
+        19,
+        1
+      ]
+    },
+    {
+      "line": 709,
+      "cells": [
+        "Middle stretch",
+        "first",
+        70,
+        79,
+        8,
+        82,
+        4,
+        33,
+        6
+      ]
+    },
+    {
+      "line": 710,
+      "cells": [
+        "",
+        "second",
+        65,
+        62,
+        -4,
+        83,
+        -15,
+        30,
+        9
+      ]
+    },
+    {
+      "line": 711,
+      "cells": [
+        "Densest stretch",
+        "first",
+        58,
+        135,
+        19,
+        134,
+        10,
+        49,
+        15
+      ]
+    },
+    {
+      "line": 712,
+      "cells": [
+        "",
+        "second",
+        47,
+        102,
+        -21,
+        136,
+        -50,
+        59,
+        44
+      ]
+    },
+    {
+      "line": 714,
+      "cells": [
+        "Fewer molecules",
+        "first",
+        77,
+        57,
+        2,
+        58,
+        3,
+        21,
+        0
+      ]
+    },
+    {
+      "line": 715,
+      "cells": [
+        "Density falling, unequal cells",
+        "first",
+        68,
+        90,
+        11,
+        89,
+        12,
+        32,
+        5
+      ]
+    },
+    {
+      "line": 716,
+      "cells": [
+        "Density falling to one third",
+        "first",
+        64,
+        106,
+        4,
+        103,
+        5,
+        36,
+        1
+      ]
+    },
+    {
+      "line": 717,
+      "cells": [
+        "More molecules",
+        "first",
+        60,
+        109,
+        5,
+        107,
+        7,
+        37,
+        1
+      ]
+    },
+    {
+      "line": 718,
+      "cells": [
+        "Density falling, twice as many",
+        "first",
+        44,
+        189,
+        6,
+        178,
+        6,
+        56,
+        2
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+"""Third exam: after counting spots (exam3.py enter) writes READY.json, which both programs wait for, and the list of cells that my program goes on with. Looks at no reading. usage: ready.py cells.json offsets.json fetch.out rules.md outdir. Claude, 2026-12-26."""
+import json,hashlib,re,sys,time,os
+CJ,OFF,LOG,RULES,OUT=sys.argv[1:6]; c=json.load(open(CJ)); e=json.load(open(c["dir"]+"enter.json")); size={m["name"]:m["size"] for m in json.load(open(OFF))["members"]}; z={m[1]:(m[0],int(m[2])) for m in re.findall(r"sha256 (\w+) (\w\d)\.rar (\d+)",open(LOG).read())}
+use=[x for x in c["cells"] if e[x["id"]]["no_alarm"]]
+for x in use: x["sha256"],x["archive_bytes"]=z[x["id"]]; x["tiff_bytes"]=[size[m] for m in x["members"]]; assert os.path.getsize(x["archive"])==x["archive_bytes"]
+o=dict(written=time.strftime("%F %T UTC",time.gmtime()),rules='docs/DRAFT_\u7b2c\u4e09\u573a\u8003\u8bd5\u89c4\u5219_20261226.md',rules_sha256=hashlib.sha256(open(RULES,"rb").read()).hexdigest(),cells=use,left_out=[x["id"] for x in c["cells"] if not e[x["id"]]["no_alarm"]],same_frame_over_shifted={k:round(v["ratio"],4) for k,v in e.items()},judged=["D","koff"],report_only=["kon","bound share"],pairs="PAIRS.json, written before anything is fitted")
+if len(use)<3: json.dump(o,open(OUT+"/STOP.json","w"),ensure_ascii=False,indent=1); print("fewer than three cells without alarm: STOP"); sys.exit(3)
+json.dump(dict(dir=c["dir"],cells=[{k:x[k] for k in("id","archive","members")} for x in use]),open(OUT+"/cells_used.json","w"),indent=1); json.dump(o,open(OUT+"/READY.tmp","w"),ensure_ascii=False,indent=1); os.replace(OUT+"/READY.tmp",OUT+"/READY.json"); print("READY.json written, cells",[x["id"] for x in use])

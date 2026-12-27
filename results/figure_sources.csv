@@ -1,0 +1,17 @@
+panel,file,contents
+1b,../figures/data/figure_1_clip.json,"display counts, frame and time shift"
+1c,../figures/data/figure_1_steps.json,"step histograms, detected counts and neighbour counts"
+1d,../figures/data/figure_1_curve.json,"reference estimates, weighted curve and uncertainty"
+2a-c,../figures/data/figure_2.json,conditions: all per-condition estimates
+2d,../figures/data/figure_2.json,padding: per-condition estimates at the two noise levels
+3a,../figures/data/figure_3.json,S: fitted effects and intervals from each external program
+3b,../figures/data/figure_3.json,"B and e4: labelling density, errors and pooled four-shift errors"
+3c-e,../figures/data/figure_3.json,Q: the density sweep at one and two copies
+3f,../figures/data/figure_3.json,M and T: alternate motion and linkage
+4a-b,../figures/data/figure_4.json,pooled: membrane estimates by cell group and program
+4c,../figures/data/figure_4.json,pairs_first and pairs_second: diffusion and uncertainty by pair
+5a-b,../figures/data/bacterial_stretches.json,"first, second, natural, gains: per-stretch rates"
+5c-d,../figures/data/bacterial_stretches.json,match_first and match_second: pair estimates
+5c-d,../figures/data/figure_5.json,direct_first: direct predicted rise standard errors
+6a,../figures/data/figure_6.json,"gain, mine, sec, oth: gains and departures with known reference"
+6b-c,../figures/data/bacterial_stretches.json,per-stretch and paired rises and gains

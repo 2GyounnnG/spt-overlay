@@ -1,0 +1,15 @@
+{
+  "archive": "Zenodo 7548793",
+  "panels": [
+    "recorded",
+    "shifted",
+    "overlay"
+  ],
+  "spots": [
+    11,
+    7,
+    16
+  ],
+  "frame": 20,
+  "shift_frames": 333
+}

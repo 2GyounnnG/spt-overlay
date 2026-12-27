@@ -1,0 +1,49 @@
+{
+  "title": "Two design choices, separately.",
+  "manuscript_rows": [
+    {
+      "line": 115,
+      "cells": [
+        "",
+        "\\multicolumn{2}{c}{Neighbours counted}",
+        ""
+      ]
+    },
+    {
+      "line": 117,
+      "cells": [
+        "",
+        "in a ring",
+        "\\parbox[b]{1.75cm}{\\raggedleft within two linking distances}",
+        "Gain"
+      ]
+    },
+    {
+      "line": 119,
+      "cells": [
+        "Fit, then extrapolate",
+        "49 (44\u201355)",
+        "56 (51\u201361)",
+        "7 (3\u201310)"
+      ]
+    },
+    {
+      "line": 120,
+      "cells": [
+        "Extrapolate, then fit",
+        "74 (68\u201380)",
+        "87 (83\u201390)",
+        "12 (7\u201317)"
+      ]
+    },
+    {
+      "line": 121,
+      "cells": [
+        "Gain",
+        "25 (20\u201330)",
+        "30 (26\u201335)",
+        ""
+      ]
+    }
+  ]
+}
