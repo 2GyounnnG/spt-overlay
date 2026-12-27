@@ -2,7 +2,7 @@
   "title": "Fits with negative weights in one condition",
   "manuscript_rows": [
     {
-      "line": 490,
+      "line": 492,
       "cells": [
         "Distance (\\textmu m)",
         "Layers",
@@ -15,7 +15,7 @@
       ]
     },
     {
-      "line": 492,
+      "line": 494,
       "cells": [
         0.34,
         1,
@@ -28,7 +28,7 @@
       ]
     },
     {
-      "line": 493,
+      "line": 495,
       "cells": [
         0.34,
         2,
@@ -41,7 +41,7 @@
       ]
     },
     {
-      "line": 494,
+      "line": 496,
       "cells": [
         0.4,
         1,
@@ -54,7 +54,7 @@
       ]
     },
     {
-      "line": 495,
+      "line": 497,
       "cells": [
         0.4,
         2,

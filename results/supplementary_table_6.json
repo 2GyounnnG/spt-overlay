@@ -2,7 +2,7 @@
   "title": "How dense a movie may be.",
   "manuscript_rows": [
     {
-      "line": 550,
+      "line": 552,
       "cells": [
         "",
         "\\multicolumn{3}{c}{Unbinding}",
@@ -12,7 +12,7 @@
       ]
     },
     {
-      "line": 552,
+      "line": 554,
       "cells": [
         "Neighbours",
         "movie",
@@ -30,7 +30,7 @@
       ]
     },
     {
-      "line": 554,
+      "line": 556,
       "cells": [
         0.46,
         12,
@@ -48,7 +48,7 @@
       ]
     },
     {
-      "line": 555,
+      "line": 557,
       "cells": [
         0.9,
         16,
@@ -66,7 +66,7 @@
       ]
     },
     {
-      "line": 556,
+      "line": 558,
       "cells": [
         1.32,
         11,
@@ -84,7 +84,7 @@
       ]
     },
     {
-      "line": 557,
+      "line": 559,
       "cells": [
         1.72,
         -4,
@@ -102,7 +102,7 @@
       ]
     },
     {
-      "line": 558,
+      "line": 560,
       "cells": [
         2.46,
         -8,
@@ -120,7 +120,7 @@
       ]
     },
     {
-      "line": 559,
+      "line": 561,
       "cells": [
         3.14,
         -5,

@@ -2,7 +2,7 @@
   "title": "Simulated rod-shaped bacteria.",
   "manuscript_rows": [
     {
-      "line": 703,
+      "line": 705,
       "cells": [
         "",
         "",
@@ -13,7 +13,7 @@
       ]
     },
     {
-      "line": 705,
+      "line": 707,
       "cells": [
         "Set",
         "Program",
@@ -27,7 +27,7 @@
       ]
     },
     {
-      "line": 707,
+      "line": 709,
       "cells": [
         "Sparsest stretch",
         "first",
@@ -41,7 +41,7 @@
       ]
     },
     {
-      "line": 708,
+      "line": 710,
       "cells": [
         "",
         "second",
@@ -55,7 +55,7 @@
       ]
     },
     {
-      "line": 709,
+      "line": 711,
       "cells": [
         "Middle stretch",
         "first",
@@ -69,7 +69,7 @@
       ]
     },
     {
-      "line": 710,
+      "line": 712,
       "cells": [
         "",
         "second",
@@ -83,7 +83,7 @@
       ]
     },
     {
-      "line": 711,
+      "line": 713,
       "cells": [
         "Densest stretch",
         "first",
@@ -97,7 +97,7 @@
       ]
     },
     {
-      "line": 712,
+      "line": 714,
       "cells": [
         "",
         "second",
@@ -111,7 +111,7 @@
       ]
     },
     {
-      "line": 714,
+      "line": 716,
       "cells": [
         "Fewer molecules",
         "first",
@@ -125,7 +125,7 @@
       ]
     },
     {
-      "line": 715,
+      "line": 717,
       "cells": [
         "Density falling, unequal cells",
         "first",
@@ -139,7 +139,7 @@
       ]
     },
     {
-      "line": 716,
+      "line": 718,
       "cells": [
         "Density falling to one third",
         "first",
@@ -153,7 +153,7 @@
       ]
     },
     {
-      "line": 717,
+      "line": 719,
       "cells": [
         "More molecules",
         "first",
@@ -167,7 +167,7 @@
       ]
     },
     {
-      "line": 718,
+      "line": 720,
       "cells": [
         "Density falling, twice as many",
         "first",

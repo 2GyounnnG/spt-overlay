@@ -5,7 +5,7 @@ panel,file,contents
 2a-c,../figures/data/figure_2.json,conditions: all per-condition estimates
 2d,../figures/data/figure_2.json,padding: per-condition estimates at the two noise levels
 3a,../figures/data/figure_3.json,S: fitted effects and intervals from each external program
-3b,../figures/data/figure_3.json,"B and e4: labelling density, errors and pooled four-shift errors"
+3b,../figures/data/figure_3.json,"B: labelling density, errors and pooled four-shift errors"
 3c-e,../figures/data/figure_3.json,Q: the density sweep at one and two copies
 3f,../figures/data/figure_3.json,M and T: alternate motion and linkage
 4a-b,../figures/data/figure_4.json,pooled: membrane estimates by cell group and program

@@ -2,7 +2,7 @@
   "title": "How far back the 150 random conditions had to go.",
   "manuscript_rows": [
     {
-      "line": 570,
+      "line": 572,
       "cells": [
         "c",
         "Conditions",
@@ -14,7 +14,7 @@
       ]
     },
     {
-      "line": 572,
+      "line": 574,
       "cells": [
         "0.9\u20131.1",
         114,
@@ -26,7 +26,7 @@
       ]
     },
     {
-      "line": 573,
+      "line": 575,
       "cells": [
         "1.1\u20131.6",
         16,
@@ -38,7 +38,7 @@
       ]
     },
     {
-      "line": 574,
+      "line": 576,
       "cells": [
         "1.7\u20132.0",
         6,
@@ -50,7 +50,7 @@
       ]
     },
     {
-      "line": 575,
+      "line": 577,
       "cells": [
         "2.1\u20133.0",
         9,
@@ -62,7 +62,7 @@
       ]
     },
     {
-      "line": 576,
+      "line": 578,
       "cells": [
         "3.0\u20136.1",
         14,

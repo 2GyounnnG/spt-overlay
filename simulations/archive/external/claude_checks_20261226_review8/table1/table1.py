@@ -5,7 +5,7 @@ Reference: sp9e's own, every molecule alone, same seed. usage: table1.py seconds
 from reproduction_paths import archive as _archive, scratch as _scratch
 import os,sys,json,csv,time
 for k in("OMP_NUM_THREADS","OPENBLAS_NUM_THREADS","MKL_NUM_THREADS"): os.environ[k]="1"
-sys.dont_write_bytecode=True; T0=time.time(); R0=_archive(''); CK=R0+"external/claude_checks_20261225/"; H=os.path.dirname(os.path.abspath(__file__))+"/"; U=_scratch('sim/sp7m'); sys.path[:0]=[U,U+"/lib",os.environ.get("FF",CK+"cd86_exam"),CK+"fix_review"]
+sys.dont_write_bytecode=True; T0=time.time(); R0=_archive(''); CK=R0+"external/claude_checks_20261225/"; H=os.path.dirname(os.path.abspath(__file__))+"/"; U=_archive('work/sp7m'); sys.path[:0]=[U,U+"/lib",os.environ.get("FF",CK+"cd86_exam"),CK+"fix_review"]
 import numpy as np, imaging; imaging.power_check=lambda:None
 import generate as gen; gen.power_check=lambda:None
 from generate import FRAMES,SIDE,WIDTH,brightness,expand_parts,point_rows

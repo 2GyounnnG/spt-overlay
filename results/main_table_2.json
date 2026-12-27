@@ -2,7 +2,7 @@
   "title": "Existing remedies on the same simulated movies.",
   "manuscript_rows": [
     {
-      "line": 179,
+      "line": 181,
       "cells": [
         "",
         "\\koff",
@@ -12,7 +12,7 @@
       ]
     },
     {
-      "line": 181,
+      "line": 183,
       "cells": [
         "As it is, 0.40 \u00b5m",
         15.5,
@@ -22,7 +22,7 @@
       ]
     },
     {
-      "line": 182,
+      "line": 184,
       "cells": [
         "As it is, 0.30 \u00b5m",
         13.3,
@@ -32,7 +32,7 @@
       ]
     },
     {
-      "line": 183,
+      "line": 185,
       "cells": [
         "Short distance, 0.20 \u00b5m",
         6.1,
@@ -42,7 +42,7 @@
       ]
     },
     {
-      "line": 184,
+      "line": 186,
       "cells": [
         "Tracks of \u226520 spots, 0.30 \u00b5m",
         27.4,
@@ -52,7 +52,7 @@
       ]
     },
     {
-      "line": 185,
+      "line": 187,
       "cells": [
         "FidlTrack segments, 0.40 \u00b5m",
         15.3,
@@ -62,7 +62,7 @@
       ]
     },
     {
-      "line": 186,
+      "line": 188,
       "cells": [
         "Unambiguous links, 0.40 \u00b5m",
         15.1,
@@ -72,7 +72,7 @@
       ]
     },
     {
-      "line": 187,
+      "line": 189,
       "cells": [
         "\\quad same, distance at plateau",
         11.1,
@@ -82,7 +82,7 @@
       ]
     },
     {
-      "line": 188,
+      "line": 190,
       "cells": [
         "TARDIS",
         "\u2013",
@@ -92,13 +92,13 @@
       ]
     },
     {
-      "line": 190,
+      "line": 192,
       "cells": [
         "\\multicolumn{5}{@{}l}{This work, equal camera noise, equation~(\\ref{eq:lik})}"
       ]
     },
     {
-      "line": 191,
+      "line": 193,
       "cells": [
         "\\quad 0.30 \u00b5m",
         1.9,
@@ -108,7 +108,7 @@
       ]
     },
     {
-      "line": 192,
+      "line": 194,
       "cells": [
         "\\quad 0.40 \u00b5m",
         2.4,
@@ -118,29 +118,29 @@
       ]
     },
     {
-      "line": 193,
+      "line": 195,
       "cells": [
         "\\multicolumn{5}{@{}l}{This work, padded noise, equation~(\\ref{eq:three})}"
       ]
     },
     {
-      "line": 194,
+      "line": 196,
       "cells": [
         "\\quad 0.30 \u00b5m",
-        3.4,
-        4.3,
-        2.2,
-        1.9
+        3.5,
+        4.4,
+        2.1,
+        2.1
       ]
     },
     {
-      "line": 195,
+      "line": 197,
       "cells": [
         "\\quad 0.40 \u00b5m",
-        1.6,
-        4.6,
-        1.2,
-        3.1
+        1.8,
+        5.1,
+        1.5,
+        3.5
       ]
     }
   ]

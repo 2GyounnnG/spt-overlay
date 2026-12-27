@@ -13,6 +13,8 @@ Download public inputs from the repository listed below and keep them outside th
 
 Figure 1b's PNGs are adapted from Simon, Tinevez and van Teeffelen, *Dataset for publication: ExTrack characterizes transition kinetics and diffusion in noisy single-particle tracks*, Zenodo 7548793 ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). The illustration subtracts a temporal background, uses matched display noise, combines two frames, crops the field and overlays detection markers and a scale bar. The figure replot uses the rendered adaptations.
 
+The S-BIAD4520 strain table does not list JM190 or JM200, although the archive contains files for both. The archive has files matching the other 13 table entries, but none under the table's names for RpoC (CJW7519) or RpsB (CJW7528). By elimination JM190 may be either of those strains; its identity is inferred, and the files do not distinguish the two possibilities.
+
 ## Optional comparison software
 
 Install these separately; they are not dependencies of the core package:

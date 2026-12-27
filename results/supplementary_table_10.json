@@ -2,7 +2,7 @@
   "title": "Test 4 in numbers.",
   "manuscript_rows": [
     {
-      "line": 669,
+      "line": 671,
       "cells": [
         "",
         "",
@@ -11,7 +11,7 @@
       ]
     },
     {
-      "line": 671,
+      "line": 673,
       "cells": [
         "Added",
         "Estimate",
@@ -24,7 +24,7 @@
       ]
     },
     {
-      "line": 673,
+      "line": 675,
       "cells": [
         "Same field",
         "unbinding",
@@ -37,7 +37,7 @@
       ]
     },
     {
-      "line": 674,
+      "line": 676,
       "cells": [
         "",
         "binding",
@@ -50,7 +50,7 @@
       ]
     },
     {
-      "line": 675,
+      "line": 677,
       "cells": [
         "",
         "diffusion",
@@ -63,7 +63,7 @@
       ]
     },
     {
-      "line": 676,
+      "line": 678,
       "cells": [
         "Other field",
         "unbinding",
@@ -76,7 +76,7 @@
       ]
     },
     {
-      "line": 677,
+      "line": 679,
       "cells": [
         "",
         "binding",
@@ -89,7 +89,7 @@
       ]
     },
     {
-      "line": 678,
+      "line": 680,
       "cells": [
         "",
         "diffusion",
@@ -102,7 +102,7 @@
       ]
     },
     {
-      "line": 685,
+      "line": 687,
       "cells": [
         "Rates per second, sparse \u2192 dense",
         "",
@@ -111,7 +111,7 @@
       ]
     },
     {
-      "line": 687,
+      "line": 689,
       "cells": [
         "",
         "",
@@ -122,7 +122,7 @@
       ]
     },
     {
-      "line": 689,
+      "line": 691,
       "cells": [
         "Unbinding",
         "0.35 \u00b5m",
@@ -133,7 +133,7 @@
       ]
     },
     {
-      "line": 690,
+      "line": 692,
       "cells": [
         "",
         "0.40 \u00b5m",
@@ -144,7 +144,7 @@
       ]
     },
     {
-      "line": 691,
+      "line": 693,
       "cells": [
         "Binding",
         "0.35 \u00b5m",
@@ -155,7 +155,7 @@
       ]
     },
     {
-      "line": 692,
+      "line": 694,
       "cells": [
         "",
         "0.40 \u00b5m",

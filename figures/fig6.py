@@ -4,7 +4,7 @@ fig=plt.figure(figsize=(7.2,2.95)); g=.40
 # a: gains, two_programs_truth/lost_*.txt; readings, truth.txt (second) and mine/nat.txt (first); other made-up bacteria, crowd/*.txt and crowd/README.md
 snapshot = load_data("figure_6.json")
 gain, sec, mine, oth = (snapshot[key] for key in ("gain", "sec", "mine", "oth"))
-print("gains", gain, "second", sec, "first", mine, "others", oth)
+print("gains", gain, "second", sec, "first", mine, "others", [(round(x), k, b) for x, k, b in oth])
 letter(fig,.005,.90,"a"); a=fig.add_axes([.085,.30,.255,.575]); a.axhspan(-20,20,color=BAND,zorder=0,lw=0); a.axhline(0,color="k",lw=.6)
 for xs,ys,c,m,s in((gain["first"],mine,ZERO,"o",4.6),([x for x,_,_ in oth],[(k,b) for _,k,b in oth],ZERO,"^",4.6),(gain["second"],sec,SECOND,"D",4.0)):
     a.plot(xs,[y[0] for y in ys],m,ms=s,color=c,zorder=3); a.plot(xs,[y[1] for y in ys],m,ms=s,mfc="w",mec=c,mew=1.1,zorder=3)

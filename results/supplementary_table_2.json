@@ -2,7 +2,7 @@
   "title": "Random conditions in numbers.",
   "manuscript_rows": [
     {
-      "line": 459,
+      "line": 461,
       "cells": [
         "",
         "",
@@ -11,7 +11,7 @@
       ]
     },
     {
-      "line": 461,
+      "line": 463,
       "cells": [
         "",
         "",
@@ -22,7 +22,7 @@
       ]
     },
     {
-      "line": 463,
+      "line": 465,
       "cells": [
         "Estimates",
         "Number",
@@ -35,7 +35,7 @@
       ]
     },
     {
-      "line": 465,
+      "line": 467,
       "cells": [
         "All with resolved bias",
         986,
@@ -48,7 +48,7 @@
       ]
     },
     {
-      "line": 466,
+      "line": 468,
       "cells": [
         "Unbinding rate",
         246,
@@ -61,7 +61,7 @@
       ]
     },
     {
-      "line": 467,
+      "line": 469,
       "cells": [
         "Binding rate",
         249,
@@ -74,7 +74,7 @@
       ]
     },
     {
-      "line": 468,
+      "line": 470,
       "cells": [
         "Diffusion",
         259,
@@ -87,7 +87,7 @@
       ]
     },
     {
-      "line": 469,
+      "line": 471,
       "cells": [
         "Bound fraction (odds)",
         232,
@@ -100,7 +100,7 @@
       ]
     },
     {
-      "line": 470,
+      "line": 472,
       "cells": [
         "Not clustered",
         748,
@@ -113,7 +113,7 @@
       ]
     },
     {
-      "line": 471,
+      "line": 473,
       "cells": [
         "Clustered, membrane-like",
         181,
@@ -126,7 +126,7 @@
       ]
     },
     {
-      "line": 472,
+      "line": 474,
       "cells": [
         "Clustered, nuclear-factor-like",
         57,
@@ -139,7 +139,7 @@
       ]
     },
     {
-      "line": 473,
+      "line": 475,
       "cells": [
         "Bound pairs below the resolution",
         130,
@@ -152,7 +152,7 @@
       ]
     },
     {
-      "line": 474,
+      "line": 476,
       "cells": [
         "113 conditions not used to learn the distance",
         745,
@@ -165,7 +165,7 @@
       ]
     },
     {
-      "line": 475,
+      "line": 477,
       "cells": [
         "Separate recomputation, 37 conditions",
         247,
@@ -178,7 +178,7 @@
       ]
     },
     {
-      "line": 477,
+      "line": 479,
       "cells": [
         "All estimates, no selection",
         "1,064",
@@ -191,7 +191,7 @@
       ]
     },
     {
-      "line": 478,
+      "line": 480,
       "cells": [
         "Bias not resolved",
         78,

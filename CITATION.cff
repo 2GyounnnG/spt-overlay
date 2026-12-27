@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: If you use this software, please cite the software and the accompanying manuscript.
-title: "spt-overlay: Temporal image overlay for single-molecule tracking"
+title: "spt-overlay: temporal image overlay for single-molecule tracking"
 type: software
 authors:
   - family-names: Wang

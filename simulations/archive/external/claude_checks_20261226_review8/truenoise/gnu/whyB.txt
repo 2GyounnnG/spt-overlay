@@ -1,0 +1,8 @@
+equal noise, eq. (2)               n 229 share 83.8% (77-90) off by median 2.6 90% 12 | half-width/bias median 0.35; intervals holding zero 96%; left, signed median -0.007; half-width median 10.7%
+padded, eq. (3), one shift         n 229 share 50.7% (42-59) off by median 7.2 90% 41 | half-width/bias median 0.47; intervals holding zero 83%; left, signed median -0.035; half-width median 16.1%
+membrane: equal noise, eq. (2)     n 757 share 91.3% (88-94) off by median 0.9 90% 5 | half-width/bias median 0.14; intervals holding zero 87%; left, signed median +0.024; half-width median 2.4%
+membrane: padded, eq. (3)          n 761 share 81.6% (78-86) off by median 1.5 90% 11 | half-width/bias median 0.18; intervals holding zero 71%; left, signed median -0.011; half-width median 2.7%
+neighbour counts per condition, recorded movie (pairs, both ways): median n_rec 0.0014
+well measured but off: B010 D rec 0.261±0.011 three -0.072±0.025 c3 1.629
+well measured but off: B010 kon rec 0.451±0.030 three 0.128±0.049 c3 1.629
+well measured but off: B040 D rec 0.823±0.018 three -28.610±0.012 c3 5.046

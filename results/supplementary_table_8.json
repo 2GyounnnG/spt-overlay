@@ -2,7 +2,7 @@
   "title": "Outcomes of the four tests.",
   "manuscript_rows": [
     {
-      "line": 595,
+      "line": 597,
       "cells": [
         "Test and question",
         "First program",
@@ -11,7 +11,70 @@
       ]
     },
     {
+      "line": 599,
+      "cells": [
+        "1. CD86, 3 cells, 3 pairs; diffusion; fit, then extrapolate",
+        "All criteria met. r=0.04\u00b10.07, 0.09\u00b10.06",
+        "Stopped at the noise check (0.60% and 0.51% in one pair). Afterwards, with noise measured per pixel: r=0.00 (-0.06 to 0.05), 0.06 (0.01 to 0.11)",
+        "Undecided"
+      ]
+    },
+    {
+      "line": 600,
+      "cells": [
+        "2. CTLA4, 3 cells, 3 pairs; diffusion; fit, then extrapolate",
+        "Stopped at the noise check (0.504%). Afterwards: r=0.20\u00b10.05, 0.30\u00b10.05",
+        "r=0.15 (0.11 to 0.19), 0.25 (0.20 to 0.29). Criteria c and d not met at 0.50 \u00b5m",
+        "Undecided"
+      ]
+    },
+    {
+      "line": 601,
+      "cells": [
+        "3. CTLA4-dHT7, 4 cells, 6 pairs; diffusion; extrapolate, then fit",
+        "r=0.04 (-0.03 to 0.11), 0.01 (-0.05 to 0.07). Criterion d not met (two pairs, 0.27 and 0.31)",
+        "r=0.07 (0.00 to 0.12), 0.06 (0.00 to 0.10). Criterion d not met (one pair, 0.29 and 0.36)",
+        "Undecided"
+      ]
+    },
+    {
+      "line": 602,
+      "cells": [
+        "\\quad unbinding",
+        "Passed. r=-0.03\u00b10.16, -0.03\u00b10.15",
+        "r=0.25 (-0.04 to 0.47), 0.19 (-0.12 to 0.42). Criterion c not met",
+        "Undecided"
+      ]
+    },
+    {
+      "line": 603,
+      "cells": [
+        "4. JM190, 5 movies; prediction, same field (15 pairs)",
+        "Passed",
+        "Criterion b not met: for unbinding the control also came within the line. Criterion c met",
+        "Undecided"
+      ]
+    },
+    {
       "line": 604,
+      "cells": [
+        "\\quad prediction, other field (12 pairs)",
+        "Passed",
+        "Criterion b not met. r entirely beyond the line",
+        "Undecided"
+      ]
+    },
+    {
+      "line": 605,
+      "cells": [
+        "\\quad sparse and dense movie meet at zero (15 pairs)",
+        "Passed",
+        "Criterion b not met. r beyond the line at 0.40 \u00b5m, interval not computable at 0.35 \u00b5m",
+        "Undecided"
+      ]
+    },
+    {
+      "line": 606,
       "cells": [
         "\\quad slope of unbinding over natural crowding, line \u00b10.5 (15 stretches)",
         "Undecided. r=0.53 (0.04 to 1.02), 0.58 (0.10 to 1.06)",
