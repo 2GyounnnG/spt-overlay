@@ -39,3 +39,8 @@ The paper currently recommends equation (3) only for membrane-protein-like movie
 Prediction within the observed range is less demanding than extrapolation to zero. The paper's retrospective guidance is to consider zero only where the copy adds above about 70% of the spots at matched noise, treat 50–70% as uncertain and report sensitivity alone at lower gains. This is not a validated universal cutoff. Report spot gain, observed counts and the within-frame versus shifted-frame neighbour ratio. Look at multiple shifts. A small or unresolved effect, non-stationary imaging, clustering beyond the counting radius, interactions between molecules that move together, or a bad signed fit all limit what zero can mean. Check convergence, local curvature and bounds. The correction targets the single-molecule estimate of the chosen pipeline, including its remaining model and localisation bias.
 
 Code: MIT, copyright Ruiqi Wang. The rendered example from a public movie in Figure 1b is attributed and separately licensed in [DATA.md](DATA.md).
+
+## Citation
+
+- **Paper:** Ruiqi Wang, *Self-calibration of crowding bias in single-molecule tracking by temporal image overlay* (2026), [10.5281/zenodo.25681711](https://doi.org/10.5281/zenodo.25681711).
+- **Software and derived data:** Ruiqi Wang, *spt-overlay* v0.1.0 (2026), [10.5281/zenodo.25681750](https://doi.org/10.5281/zenodo.25681750).

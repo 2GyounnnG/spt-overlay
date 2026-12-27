@@ -7,6 +7,7 @@ authors:
     given-names: Ruiqi
 version: 0.1.0
 license: MIT
+doi: 10.5281/zenodo.25681750
 preferred-citation:
   type: manuscript
   title: Self-calibration of crowding bias in single-molecule tracking by temporal image overlay
@@ -14,3 +15,4 @@ preferred-citation:
     - family-names: Wang
       given-names: Ruiqi
   year: 2026
+  doi: 10.5281/zenodo.25681711
